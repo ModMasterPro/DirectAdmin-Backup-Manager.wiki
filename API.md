@@ -14,7 +14,8 @@ Available functions:
 * BM_MYSQL_SAVE
 * BM_TASK_SATUS
 
-Before you begin you need to get httpsocket.php (A socket classfrom DirectAdmin).
+Before you begin you need to get **httpsocket.php** from DirectAdmin:
+
 `wget http://files.directadmin.com/services/all/httpsocket/httpsocket.php.3.0.2 -O httpsocket.php`
 
 ## BM_BACKUP_LOCATIONS
