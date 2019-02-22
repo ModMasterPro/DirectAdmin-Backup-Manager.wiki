@@ -26,6 +26,8 @@ Save on low server resource and less support ticket from customers.
   * Backup schedule.
   * Local backup
   * Remote backup
+  * FTP backup
+  * S3 object storages backup (Amazon S3/Wasabi/Google cloud)
 
 ## Requirements
   * DirectAdmin
