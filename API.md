@@ -1,6 +1,6 @@
 # BackupManager API description
 
-`API request URL: /CMD_PLUGINS/backup_manager/api.raw?<FUNCTION_NAME>`
+`API request URL: /CMD_PLUGINS/backup_manager/api.raw?CMD_API=<FUNCTION_NAME>`
 
 Available functions:
 * BM_BACKUP_LOCATIONS
