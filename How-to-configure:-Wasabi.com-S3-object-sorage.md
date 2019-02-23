@@ -47,7 +47,7 @@ Save settings
 Click **Check connection** to verify yuor sattings.  
 ![DirectAdmin BackupManager and Wasabi success connection test](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-test-connection.png)  
 
-> If you see green borger and button label has changed to **Succes**  you have done all steps right and now ready use Wasabi S3 storage for your backups.  
+> If you see green border around bucket name field and button label has changed to **Succes**  you have done all steps right and now ready use Wasabi S3 storage for your backups.  
 
 **Step 4**  
 Change **Enable S3 backup** from **No** to **Yes**  to start useing this storage.  
