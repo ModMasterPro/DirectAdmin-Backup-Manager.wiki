@@ -28,7 +28,7 @@ Rememebr bucket name and selected region.
 ![Create new S3 Wasabi access keys Step 1](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-create-access-keys-step1.png)  
   
 **Step 2**  
-![Create new S3 Wasabi access keys Step s](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-create-access-keys-step2.png)  
+![Create new S3 Wasabi access keys Step s](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-create-access-keys-step2-v2.png)  
 Remember Access and secret keys.  
   
 ## Plugin settings
