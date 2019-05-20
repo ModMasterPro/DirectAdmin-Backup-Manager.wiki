@@ -8,6 +8,9 @@ To  isntall you can use
 **Ubuntu apt-get**  
 `sudo apt-get update && apt-get install awscli`  
 **Using PIP**  
+Prepare (CentOS):  
+`yum install python python-pip -y`  
+And after run:  
 `sudo pip install awscli`  
 Check if it was installed:  
 `$which aws`  
