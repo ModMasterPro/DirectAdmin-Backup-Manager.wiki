@@ -2,7 +2,7 @@
 ## Before you begin
 Check if you have rsync installed on your Directadmin and backup servers. Install it if missing.  
 `$which rsync`  
-To  isntall you can use  
+To  install you can use  
 **CentOS yum:**  
 `sudo yum install rsync -y`  
 **Ubuntu apt-get**  
