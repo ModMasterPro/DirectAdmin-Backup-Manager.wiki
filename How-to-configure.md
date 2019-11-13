@@ -2,7 +2,7 @@
 
 * [Plugin settings](#plugin-settings)
 * [Local backup settings](#local-backup-settings)
-* [Remote backup settings](#Remote-backup-settings)
+* [Remote backup Rsync over SSH (with key authentication)](https://github.com/ModMasterPro/DirectAdmin-Backup-Manager/wiki/How-to-configure:-Remote-backup-Rsync-over-SSH-(with-key-authentication))
 * [FTP backup settings](#FTP-backup-settings)
 * [S3 storage backup settings](#S3-storage-backup-settings)
 
