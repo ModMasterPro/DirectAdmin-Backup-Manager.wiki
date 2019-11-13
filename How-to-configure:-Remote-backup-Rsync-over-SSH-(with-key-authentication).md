@@ -89,5 +89,5 @@ Click **Check connection** to verify your settings.
 To run remote backup manually:  
 `/usr/local/directadmin/plugins/backup_manager/scripts/cron.php rbackup daily`  
   
-## Possible issue  
-<ToDo>
+## Possible issues  
+ToDo
