@@ -1,8 +1,8 @@
-# How to configure: Wasabi.com S3 object sorage
+# How to configure: Wasabi.com S3 object storage
 ## Before you begin
 Check if you have aws cli installed on your server and in stall it if missing.  
 `$which aws`  
-To  isntall you can use  
+To  install you can use  
 **CentOS yum:**  
 `sudo yum install awscli -y`  
 **Ubuntu apt-get**  
@@ -24,7 +24,7 @@ Check if it was installed:
 ![Create new S3 Wasabi bucket Step 1](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-create-bucket-step1.png)  
 **Step 2**  
 ![Create new S3 Wasabi bucket Step 2](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-create-bucket-step2.png)  
-Rememebr bucket name and selected region.  
+Remember bucket name and selected region.  
   
 ### Now create Access keys  
 **Step 1**  
@@ -41,16 +41,16 @@ Select Storage service **Wasabi.com** from dropdown menu.
 Enter Bucket name, Access key ID, Secret access key and Region from previous step.  
 ![DirectAdmin BackupManager and Wasabi S3 object storage settings](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-settings.png)  
   
-Adittionally you may need to adjust other settings or keep them default.  
+Additionally you may need to adjust other settings or keep them default.  
   
 **Step 2**  
 Save settings  
   
 **Step 3**  
-Click **Check connection** to verify yuor sattings.  
+Click **Check connection** to verify your settings.  
 ![DirectAdmin BackupManager and Wasabi success connection test](https://www.modmaster.pro/external-picture/wasabi/modmaster-wasabi-test-connection.png)  
 
-> If you see green border around bucket name field and button label has changed to **Succes**  you have done all steps right and now ready use Wasabi S3 storage for your backups.  
+> If you see green border around bucket name field and button label has changed to **Success**  you have done all steps right and now ready use Wasabi S3 storage for your backups.  
 
 **Step 4**  
 Change **Enable S3 backup** from **No** to **Yes**  to start useing this storage.  
