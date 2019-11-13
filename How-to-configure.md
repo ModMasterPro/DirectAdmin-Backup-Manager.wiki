@@ -38,11 +38,4 @@ Allows to sckip symbolic links (symlink) from backup. Available options: **Yes**
 Use file .backup_exclude_paths for custom exclude. Available options: Yes/**No**
 ### Custom exclude
 Allows to enter curtom exlude patterns.
-## Local backup settings
 
-## Remote backup settings
-ToDo
-## FTP backup settings
-ToDo
-## S3 storage backup settings
-ToDo
