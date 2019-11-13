@@ -4,7 +4,6 @@
 * [Local backup settings](#local-backup-settings)
 * [Remote backup Rsync over SSH (with password authentication)](https://github.com/ModMasterPro/DirectAdmin-Backup-Manager/wiki/How-to-configure:-Remote-backup-Rsync-over-SSH-(with-password-authentication))  
 * [Remote backup Rsync over SSH (with key authentication)](https://github.com/ModMasterPro/DirectAdmin-Backup-Manager/wiki/How-to-configure:-Remote-backup-Rsync-over-SSH-(with-key-authentication))
-* [FTP backup settings](#FTP-backup-settings)
 * [Wasabi.com S3 object storage](https://github.com/ModMasterPro/DirectAdmin-Backup-Manager/wiki/How-to-configure:-Wasabi.com-S3-object-sorage)
 
 
