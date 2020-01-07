@@ -1,7 +1,7 @@
 # How to configure: Wasabi.com S3 object storage
 ## Before you begin
 Check if you have aws cli installed on your server and in stall it if missing.  
-`$which aws`  
+`which aws`  
 To  install you can use  
 **CentOS yum:**  
 `sudo yum install awscli -y`  
