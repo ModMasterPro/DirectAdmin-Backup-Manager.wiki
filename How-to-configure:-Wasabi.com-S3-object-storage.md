@@ -13,9 +13,9 @@ Prepare (CentOS):
 And after run:  
 `sudo pip install awscli`  
 Check if it was installed:  
-`$which aws`  
+`which aws`  
 `/usr/bin/aws`  
-`$aws --version`  
+`aws --version`  
 `aws-cli/1.14.28 Python/2.7.5 Linux/4.13.4-1-pve botocore/1.8.35`  
 
 ## Create new bucket and access keys.
