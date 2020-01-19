@@ -82,7 +82,7 @@ Click **Check connection** to verify your settings.
 1. Click **Generate new key** if filed is empty or you want to get new key.  
 2. Click **Copy key into clipboard** 
 3. Login to your backup server  
-4. Use your favorite editor to add the key. (# nano /home/<backup username>/.ssh/authorized_keys).  
+4. Use your favorite editor to add the key. (# nano /home/backup username/.ssh/authorized_keys).  
 Click **Check connection** to verify your settings.  
   
 ![Backup manager remote connection success](https://www.modmaster.pro/external-picture/backup-manager/modmaster-plugin-remote-connection-success.png)  
