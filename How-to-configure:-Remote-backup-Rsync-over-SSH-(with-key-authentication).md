@@ -27,6 +27,7 @@ Verify install
 If you have firewall running on your Directadmin server, make sure you allow to open outgoing connections to your backup server or IP is whitelisted.
 Verify connection to your backup server  
 `ssh -p <ssh port> <ssh username>@<backup server name or IP>`    
+or using key file  
 `ssh -o StrictHostKeyChecking=no -o ConnectTimeout=10 -o UserKnownHostsFile=/dev/null -p <port> -i /usr/local/directadmin/plugins/backup_manager/.ssh/bmkey <ssh username>@<backup server name or IP>`    
   
 ## Plugin install
