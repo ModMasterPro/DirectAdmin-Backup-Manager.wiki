@@ -10,11 +10,11 @@ To  install you can use
 **Using PIP**  
 Prepare (CentOS):  
 `yum install python python-pip -y`  
-Prepare (CentOS8):  
+For CentOS 8 :  
 `yum install python2 python2-pip -y`  
 And after run(CentOS):  
 `sudo pip install awscli`  
-And after run(CentOS8):  
+CentOS 8 :  
 `sudo pip2 install awscli`  
 Check if it was installed:  
 `which aws`  
