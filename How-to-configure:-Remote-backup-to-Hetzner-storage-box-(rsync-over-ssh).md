@@ -1,12 +1,12 @@
 # How to configure: Remote backup to Hetzner storage box (rsync over ssh)
 ## Before you begin
-Check if you have rsync and cifs-utils installed on your Directadmin server. Install it if missing.  
+Check if you have rsync installed on your Directadmin server:  
 `$which rsync`  
-To  install you can use  
+Install it if missing:  
 **CentOS yum:**  
-`sudo yum install rsync cifs-utils -y`  
+`sudo yum install rsync -y`  
 **Ubuntu apt-get**  
-`sudo apt-get update && apt-get install rsync cifs-utils -y`  
+`sudo apt-get update && apt-get install rsync -y`  
 Verify install  
 `$which rsync`  
 `/usr/bin/rsync`  
