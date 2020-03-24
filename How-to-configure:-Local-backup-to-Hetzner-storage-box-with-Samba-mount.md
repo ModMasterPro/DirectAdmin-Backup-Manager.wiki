@@ -27,7 +27,9 @@ To mount your backup partition on startup edit fstab:
   
 ## Enable Samba access
 ![Backup manager Enable Samba access on Hetzner storage box](https://www.modmaster.pro/external-picture/hetzner/modmaster-hetzner-enable-samba.png)  
-  
+If your Directadmin server located outside Hetzner you need to enable **External reachability**:  
+![Backup manager EnableExternal reachability on Hetzner storage box](https://www.modmaster.pro/external-picture/hetzner/modmaster-hetzner-enable-external-reachability.png)  
+    
 ## Configure local backup
 **Enable backup** - Set **Yes** to enable  
 **User access** - Set **Yes** to enable user access to backups.  
@@ -42,6 +44,9 @@ Save settings
 ## Run backup manually  
 To run remote backup manually:  
 `/usr/local/directadmin/plugins/backup_manager/scripts/cron.php lbackup daily`  
+
+## Useful links  
+* [Hetzner - DokuWiki](https://wiki.hetzner.de/index.php/Storage_Boxes/en#SAMBA.2FCIFS)  
   
 ## Possible issues  
 ToDo
