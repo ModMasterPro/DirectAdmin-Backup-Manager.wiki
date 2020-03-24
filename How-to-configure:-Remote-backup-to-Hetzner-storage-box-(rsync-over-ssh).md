@@ -31,7 +31,7 @@ If your Directadmin server located outside Hetzner you need to enable **External
 ## Configure remote backup
 **Enable backup** - Set **Yes** to enable  
 **User access** - Set **Yes** to enable user access to backups.  
-**Server address** - Backup server IP or address: **<username>.your-backup.de**  
+**Server address** - Backup server IP or address: **username.your-backup.de**  
 **Port** - 23  
 **Username** - Backup username  
 **Authentication method** - Password  
