@@ -48,6 +48,7 @@ If your Directadmin server located outside Hetzner you need to enable **External
 ![Backup manager Configure local backup on Hetzner storage box](https://www.modmaster.pro/external-picture/hetzner/modmaster-hetzner-remote-settings.png)  
   
 Save settings  
+If you haven't created your backup folders on remote server you need to click **Check connection** after settings apply.  
   
 ## Run backup manually  
 To run remote backup manually:  
