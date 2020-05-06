@@ -4,6 +4,7 @@ Check if you have rsync installed on your Directadmin and backup servers. Instal
 `$which rsync`  
 To  install you can use  
 **CentOS yum:**  
+`sudo yum -y install epel-release`  
 `sudo yum install rsync -y`  
 **Ubuntu apt-get**  
 `sudo apt-get update && apt-get install rsync`  
