@@ -13,7 +13,7 @@ Verify install
 `$rsync --version`  
 `rsync  version 3.1.2  protocol version 31`  
   
-To copy SSH key to your backup server from settings page you need to have **sshpass** tool (skip this step if you want to install public key manually):  
+To copy SSH key from **Directadmin** server to your **backup** server from settings page you need to have **sshpass** tool on your **Directadmin** server (skip this step if you want to install public key manually):  
 `$which sshpass`  
 Install it if missing:  
 **CentOS yum:**  
