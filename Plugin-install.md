@@ -29,3 +29,12 @@ https://download.modmaster.pro/directadmin/backup_manager/backup_manager.tar.gz
 ![DirectAdmin plugin manager](https://download.modmaster.pro/directadmin/backup_manager/images/DirectAdminPluginManagerEnterData.png)
 4. Go to DirectAdmin “Home” and click on “Backups Manager Admin” and create your setting.
 ![DirectAdmin plugin manager](https://download.modmaster.pro/directadmin/backup_manager/images/DirectAdminHomeNew.png)
+
+
+# cli 
+
+`wget https://download.modmaster.pro/directadmin/backup_manager/backup_manager.tar.gz`  
+`mkdir -p /usr/local/directadmin/plugins/backup_manager`  
+`tar zxf ./backup_manager.tar.gz  -C /usr/local/directadmin/plugins/backup_manager`  
+`/bin/sh /usr/local/directadmin/plugins/backup_manager/scripts/install.sh`
+
